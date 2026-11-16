@@ -23,6 +23,11 @@ Versión visual: https://claude.ai/artifact/F3nhCPA5B6zScMPg3fUUmU (privada)
 | 2026-11-05 | [¿A tu desarmaduría la conocen solo en tu comuna?](reels/2026-11-05-tu-desarmaduria-en-todo-chile.md) | reel | TikTok, Instagram, Facebook | revision |
 | 2026-11-07 | [¿Cuál es tu joyita?](posts/2026-11-07-cual-es-tu-joyita.md) | post | Instagram, Facebook | revision |
 | 2026-11-07 | [Adivina el auto](reels/2026-11-07-adivina-el-auto.md) | reel | TikTok, Instagram, Facebook | revision |
+| 2026-11-17 | [Antes de buscar, ten a mano estos datos](carruseles/2026-11-17-datos-de-tu-auto.md) | carrusel | Instagram, Facebook | revision |
+| 2026-11-17 | [Buscar un repuesto, antes y ahora](reels/2026-11-17-antes-y-ahora.md) | reel | TikTok, Instagram, Facebook | revision |
+| 2026-11-19 | [Completa la frase: mi auto necesita urgente un…](posts/2026-11-19-completa-la-frase.md) | post | Instagram, Facebook | revision |
+| 2026-11-19 | [¿Qué se puede recuperar de un auto en desarme?](reels/2026-11-19-que-se-recupera-de-un-auto.md) | reel | TikTok, Instagram, Facebook | revision |
+| 2026-11-21 | [Adivina el auto #2: Volvo C30](reels/2026-11-21-adivina-el-auto-2.md) | reel | TikTok, Instagram, Facebook | revision |
 | sin fecha | [Presentación de Desarmalo.cl](reels/2026-10-16-presentacion-desarmalo.md) | reel | Instagram, Facebook | borrador |
 
 Estados: `idea` → `borrador` → `revision` → `aprobado` → `programado` → `publicado`.
