@@ -4,7 +4,7 @@ red: [instagram, facebook]
 formato: carrusel
 pilar: tips-y-compra-segura
 fecha: 2026-11-17
-estado: revision
+estado: aprobado
 ---
 
 ## Caption
